@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+
+  <!-- 1) ضبط عرض الصفحة باستخدام Viewport -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>مدينتي - المدينة المنورة</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- رأس الصفحة -->
+  <header class="header">
+    <div class="header-inner">
+      <h1 class="city-name">المدينة المنورة</h1>
+      <p class="subtitle">مدينة رسول الله ﷺ</p>
+
+      <!-- 4) زر القائمة للأجهزة الصغيرة (Hamburger) -->
+      <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+
+    <!-- 4) قائمة تنقل -->
+    <nav class="nav" id="navMenu">
+      <a href="#about">نبذة</a>
+      <a href="#gallery">الصور</a>
+      <a href="#founding">لمسة وطنية</a>
+      <a href="#facts">معلومات</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- 5) الحفاظ على الهوية والطابع الوطني -->
+    <section class="founding-card" id="founding">
+      <h2>لمسة وطنية</h2>
+      <p>
+        نفخر بتاريخ المملكة العربية السعودية وجذورها الراسخة منذ عام 1727م،
+        ونعتز بخدمة الحرمين الشريفين ورعاية زوار المدينة المنورة.
+      </p>
+      <span class="tag">يوم التأسيس</span>
+    </section>
+
+    <section class="grid">
+
+      <section class="card" id="about">
+        <h2>نبذة عن المدينة المنورة</h2>
+        <p>
+          المدينة المنورة هي ثاني أقدس مدينة في الإسلام بعد مكة المكرمة،
+          وتحتضن المسجد النبوي الشريف. تتميز بأجوائها الروحانية ومكانتها التاريخية،
+          وتستقبل ملايين الزوار سنوياً.
+        </p>
+
+        <div class="facts" id="facts">
+          <div class="fact">
+            <h3>أهم معلم</h3>
+            <p>المسجد النبوي</p>
+          </div>
+          <div class="fact">
+            <h3>الموقع</h3>
+            <p>منطقة المدينة المنورة</p>
+          </div>
+          <div class="fact">
+            <h3>مكانتها</h3>
+            <p>ثاني أقدس مدينة</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="gallery">
+        <h2>صور من المدينة</h2>
+
+        <!-- 3) الصور تتغير أبعادها حسب حجم الشاشة -->
+        <div class="images">
+          <!-- بدّلي الصور بروابطك أو بصور داخل مجلد images -->
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=60" alt="المسجد النبوي" />
+          <img src="images\ساحة المدينه المنوره 2jpg.jpg" alt="ساحة المسجد النبوي" />
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=60" alt="أجواء المدينة" />
+          <img src="images/جبل أحد.jpg" alt="معلم من المدينة" />
+        </div>
+
+       
+      </section>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 - موقع المدينة المنورة</p>
+  </footer>
+
+  <!-- جافاسكربت بسيط لفتح/إغلاق القائمة -->
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navMenu = document.getElementById("navMenu");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navMenu.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+  </script>
+
+</body>
+</html>
